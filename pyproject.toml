@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sarkari-eligibility"
+version = "0.1.0"
+description = "Explainable government-scheme eligibility engine for India (simplified rules, verify officially)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Tushar Parihar" }]
+requires-python = ">=3.9"
+keywords = ["india", "government-schemes", "eligibility", "rules-engine", "govtech"]
+
+[project.scripts]
+sarkari-eligibility = "sarkari_eligibility.cli:main"
+
+[tool.setuptools]
+packages = ["sarkari_eligibility"]
